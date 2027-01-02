@@ -1,0 +1,362 @@
+{
+  "updated_ms": 1798904611350,
+  "source": "Open-Meteo.com",
+  "location": "ভোলা",
+  "current": {
+    "temp": 18.7,
+    "feels": 19.3,
+    "humidity": 85,
+    "rain": 0.0,
+    "code": 0,
+    "wind": 10,
+    "gust": 17,
+    "dir": 330
+  },
+  "daily": [
+    {
+      "date": "2027-01-02",
+      "code": 0,
+      "max": 24,
+      "min": 16,
+      "rain": 0.0,
+      "rainProb": 0,
+      "gustMax": 25
+    },
+    {
+      "date": "2027-01-03",
+      "code": 3,
+      "max": 24,
+      "min": 16,
+      "rain": 0.0,
+      "rainProb": 0,
+      "gustMax": 20
+    },
+    {
+      "date": "2027-01-04",
+      "code": 3,
+      "max": 24,
+      "min": 17,
+      "rain": 0.0,
+      "rainProb": 0,
+      "gustMax": 19
+    }
+  ],
+  "auto": [],
+  "regions": {
+    "bhola_sadar": {
+      "current": {
+        "temp": 18.7,
+        "feels": 19.3,
+        "humidity": 85,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 10,
+        "gust": 17,
+        "dir": 330
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 24,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 25
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "max": 24,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 20
+        },
+        {
+          "date": "2027-01-04",
+          "code": 3,
+          "max": 24,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 19
+        }
+      ],
+      "auto": [],
+      "name": "ভোলা সদর",
+      "lat": 22.685,
+      "lon": 90.648
+    },
+    "borhanuddin": {
+      "current": {
+        "temp": 18.9,
+        "feels": 19.4,
+        "humidity": 85,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 11,
+        "gust": 20,
+        "dir": 331
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 24,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 27
+        },
+        {
+          "date": "2027-01-03",
+          "code": 2,
+          "max": 24,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 22
+        },
+        {
+          "date": "2027-01-04",
+          "code": 3,
+          "max": 24,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 20
+        }
+      ],
+      "auto": [],
+      "name": "বোরহানউদ্দিন",
+      "lat": 22.49,
+      "lon": 90.72
+    },
+    "dowlatkhan": {
+      "current": {
+        "temp": 20.3,
+        "feels": 21.1,
+        "humidity": 86,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 14,
+        "gust": 19,
+        "dir": 330
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 23,
+          "min": 18,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 21
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "max": 23,
+          "min": 18,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 18
+        },
+        {
+          "date": "2027-01-04",
+          "code": 3,
+          "max": 23,
+          "min": 19,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 16
+        }
+      ],
+      "auto": [],
+      "name": "দৌলতখান",
+      "lat": 22.57,
+      "lon": 90.73
+    },
+    "lalmohon": {
+      "current": {
+        "temp": 18.0,
+        "feels": 18.8,
+        "humidity": 88,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 9,
+        "gust": 17,
+        "dir": 341
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 25,
+          "min": 15,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 24
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "max": 26,
+          "min": 15,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 20
+        },
+        {
+          "date": "2027-01-04",
+          "code": 45,
+          "max": 26,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 19
+        }
+      ],
+      "auto": [],
+      "name": "লালমোহন",
+      "lat": 22.33,
+      "lon": 90.74
+    },
+    "charfasson": {
+      "current": {
+        "temp": 18.4,
+        "feels": 19.0,
+        "humidity": 87,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 11,
+        "gust": 21,
+        "dir": 343
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 25,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 25
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "max": 26,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 22
+        },
+        {
+          "date": "2027-01-04",
+          "code": 45,
+          "max": 26,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 19
+        }
+      ],
+      "auto": [],
+      "name": "চরফ্যাশন",
+      "lat": 22.18,
+      "lon": 90.75
+    },
+    "tazumuddin": {
+      "current": {
+        "temp": 18.8,
+        "feels": 19.1,
+        "humidity": 85,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 13,
+        "gust": 23,
+        "dir": 333
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 24,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 28
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "max": 25,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 24
+        },
+        {
+          "date": "2027-01-04",
+          "code": 45,
+          "max": 24,
+          "min": 16,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 20
+        }
+      ],
+      "auto": [],
+      "name": "তজুমদ্দিন",
+      "lat": 22.3,
+      "lon": 90.87
+    },
+    "monpura": {
+      "current": {
+        "temp": 20.7,
+        "feels": 21.3,
+        "humidity": 82,
+        "rain": 0.0,
+        "code": 0,
+        "wind": 14,
+        "gust": 29,
+        "dir": 340
+      },
+      "daily": [
+        {
+          "date": "2027-01-02",
+          "code": 0,
+          "max": 23,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 33
+        },
+        {
+          "date": "2027-01-03",
+          "code": 2,
+          "max": 24,
+          "min": 18,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 29
+        },
+        {
+          "date": "2027-01-04",
+          "code": 45,
+          "max": 23,
+          "min": 17,
+          "rain": 0.0,
+          "rainProb": 0,
+          "gustMax": 27
+        }
+      ],
+      "auto": [],
+      "name": "মনপুরা",
+      "lat": 22.2983,
+      "lon": 90.98
+    }
+  }
+}
